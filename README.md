@@ -1,5 +1,7 @@
 MinecraftAHK
 
+> *By hand, AI-improved*: I wrote this by hand, then used AI to improve it. [My other projects and their tags](https://github.com/ztancrell)
+
 Description:
 
 Collection of AutoHotkey scripts for Minecraft: auto-mining, timed sword attacks, and MCMMO acrobatic leveling.
